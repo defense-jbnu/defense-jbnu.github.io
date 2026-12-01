@@ -942,16 +942,16 @@
         scroll-margin-top: 110px;
     }
 
-    .site-nav > ul {
+    .site-header:not(.mobile-nav-ready) .site-nav > ul {
         grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 8px 10px;
     }
 
-    .site-nav > ul > li:last-child:nth-child(odd) {
+    .site-header:not(.mobile-nav-ready) .site-nav > ul > li:last-child:nth-child(odd) {
         grid-column: 1 / -1;
     }
 
-    .site-nav > ul > li > a {
+    .site-header:not(.mobile-nav-ready) .site-nav > ul > li > a {
         white-space: normal;
         text-align: center;
         line-height: 1.3;
