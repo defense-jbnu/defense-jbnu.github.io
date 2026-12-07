@@ -17,6 +17,20 @@
             borderWidth: 4
         },
         {
+            id: 'defense-testing',
+            url: 'popup/defense-testing_261207/index.html',
+            name: 'jbnuDefenseTestingPopup',
+            storageKey: 'jbnuDefenseTesting261207HiddenUntil',
+            startAt: '2026-12-07T00:00:00+09:00',
+            endAt: '2026-12-13T23:59:59.999+09:00',
+            title: '전북대, 79억 원 규모 국방 시험평가 거점 구축',
+            titleEn: 'JBNU Selected for a KRW 7.9 Billion Defense Testing Project',
+            mobilePriority: 2,
+            width: 560,
+            height: 860,
+            autoHeight: true
+        },
+        {
             id: 'employment-interview2',
             url: 'popup/employment-interview2_261201/index.html',
             name: 'jbnuEmploymentInterview2Popup',
