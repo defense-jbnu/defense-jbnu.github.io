@@ -1153,6 +1153,21 @@ function setupCardCarousels() {
     });
 }
 
+function setupSiteAnalytics() {
+    if (window.location.protocol !== 'https:' ||
+        window.location.hostname !== 'defense.jbnu.ac.kr' ||
+        document.querySelector('script[data-site-analytics]')) {
+        return;
+    }
+
+    const root = document.querySelector('[data-site-menu]')?.dataset.navRoot || '.';
+    const script = document.createElement('script');
+    script.async = true;
+    script.src = `${root}/assets/js/analytics.js`;
+    script.dataset.siteAnalytics = '';
+    document.head.appendChild(script);
+}
+
 document.addEventListener('DOMContentLoaded', () => {
     renderSiteUtilityLinks();
     renderSiteNavigation();
@@ -1162,6 +1177,7 @@ document.addEventListener('DOMContentLoaded', () => {
     renderSitemap();
     translateStaticContent();
     observeTranslatedContent();
+    setupSiteAnalytics();
 
     const tabBtns = document.querySelectorAll('.tab-btn');
     const tabCons = document.querySelectorAll('.tab-con');
