@@ -1,6 +1,20 @@
 (function () {
     const popupConfigs = [
         {
+            id: 'hunter-appointment',
+            url: 'popup/hunter-appointment_261218/index.html',
+            name: 'jbnuHunterAppointmentPopup',
+            storageKey: 'jbnuHunterAppointment261218HiddenUntil',
+            startAt: '2026-12-18T00:00:00+09:00',
+            endAt: '2026-12-24T23:59:59.999+09:00',
+            title: '앤드루 헌터 석좌교수 임용',
+            titleEn: 'Andrew Hunter Appointed Distinguished Professor at JBNU',
+            mobilePriority: 3,
+            width: 560,
+            height: 900,
+            autoHeight: true
+        },
+        {
             id: 'special-lecture',
             url: 'popup/special-lecture_261208/index.html',
             name: 'jbnuSpecialLecturePopup',
