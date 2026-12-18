@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
         <loc>https://defense.jbnu.ac.kr/</loc>
-        <lastmod>2026-12-07</lastmod>
+        <lastmod>2026-12-18</lastmod>
         <changefreq>weekly</changefreq>
         <priority>1.0</priority>
     </url>
@@ -32,7 +32,7 @@
     </url>
     <url>
         <loc>https://defense.jbnu.ac.kr/pages/community/column.html</loc>
-        <lastmod>2026-12-07</lastmod>
+        <lastmod>2026-12-18</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.7</priority>
     </url>
@@ -50,7 +50,7 @@
     </url>
     <url>
         <loc>https://defense.jbnu.ac.kr/pages/community/news.html</loc>
-        <lastmod>2026-12-07</lastmod>
+        <lastmod>2026-12-18</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.7</priority>
     </url>
@@ -1065,6 +1065,60 @@
     <url>
         <loc>https://defense.jbnu.ac.kr/pages/community/column-view.html?post=view_47</loc>
         <lastmod>2026-12-07</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+    </url>
+    <url>
+        <loc>https://defense.jbnu.ac.kr/pages/community/news-view.html?post=view_98</loc>
+        <lastmod>2026-12-18</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+    </url>
+    <url>
+        <loc>https://defense.jbnu.ac.kr/pages/community/news-view.html?post=view_99</loc>
+        <lastmod>2026-12-18</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+    </url>
+    <url>
+        <loc>https://defense.jbnu.ac.kr/pages/community/column-view.html?post=view_48</loc>
+        <lastmod>2026-12-18</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+    </url>
+    <url>
+        <loc>https://defense.jbnu.ac.kr/pages/community/column-view.html?post=view_49</loc>
+        <lastmod>2026-12-18</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+    </url>
+    <url>
+        <loc>https://defense.jbnu.ac.kr/pages/community/news-view.html?post=view_100</loc>
+        <lastmod>2026-12-18</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+    </url>
+    <url>
+        <loc>https://defense.jbnu.ac.kr/pages/community/news-view.html?post=view_101</loc>
+        <lastmod>2026-12-18</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+    </url>
+    <url>
+        <loc>https://defense.jbnu.ac.kr/pages/community/news-view.html?post=view_102</loc>
+        <lastmod>2026-12-18</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+    </url>
+    <url>
+        <loc>https://defense.jbnu.ac.kr/pages/community/news-view.html?post=view_103</loc>
+        <lastmod>2026-12-18</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+    </url>
+    <url>
+        <loc>https://defense.jbnu.ac.kr/pages/community/news-view.html?post=view_104</loc>
+        <lastmod>2026-12-18</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.6</priority>
     </url>
