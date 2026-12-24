@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="Content-Security-Policy" content="upgrade-insecure-requests">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <title>연구·교육 협력 확대 | 국방산업연구소</title>
+    <style>
+        @font-face { font-family: "Gmarket Sans"; src: url("../employment_260928/fonts/GmarketSansBold.woff") format("woff"); font-weight: 700; font-display: swap; }
+        @font-face { font-family: "SUIT"; src: url("../employment_260928/fonts/SUIT-Variable.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
+        * { box-sizing: border-box; }
+        body { margin: 0; background: #07182c; color: #fff; font-family: "SUIT", system-ui, sans-serif; }
+        .popup { position: relative; isolation: isolate; display: flex; flex-direction: column; height: 100vh; height: 100dvh; border: 3px solid #c9a462; }
+        .popup::before { position: absolute; z-index: -2; inset: 0; content: ""; background: url("../employment_260928/employment-defense-bg.png") center / cover; }
+        .popup::after { position: absolute; z-index: -1; inset: 0; content: ""; background: linear-gradient(145deg, rgba(4, 17, 34, .97), rgba(10, 35, 59, .9)); }
+        .brand { flex-shrink: 0; margin: 0; padding: 15px 48px 15px 24px; border-bottom: 1px solid #40556b; font-size: 18px; font-weight: 800; line-height: 1.4; }
+        .content { flex: 1; min-height: 0; overflow-y: auto; padding: 22px 24px 18px; }
+        .content-inner { display: flow-root; }
+        .kicker { margin: 0 0 9px; color: #e9c88c; font-size: 13px; font-weight: 800; letter-spacing: .08em; }
+        h1 { margin: 0 0 18px; font-family: "Gmarket Sans", sans-serif; font-size: 31px; line-height: 1.4; letter-spacing: -.04em; word-break: keep-all; }
+        .tabs { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 20px; }
+        .tabs button { min-width: 0; min-height: 52px; padding: 9px 7px; border: 1px solid #5b7590; border-radius: 8px; background: #102b44; color: #d5e2ee; font: inherit; font-size: 16px; font-weight: 800; line-height: 1.4; cursor: pointer; word-break: keep-all; }
+        .tabs button[aria-selected="true"] { border-color: #e9c88c; background: #e9c88c; color: #0a2036; box-shadow: 0 3px 14px #0004; }
+        .tabs button:hover { border-color: #f5d698; }
+        .panel[hidden] { display: none; }
+        .date { margin: 0 0 7px; color: #b8cedf; font-size: 13px; font-weight: 650; }
+        h2 { margin: 0 0 15px; font-size: 24px; line-height: 1.45; font-weight: 850; letter-spacing: -.025em; word-break: keep-all; }
+        h2 span { display: block; color: #f1d49d; }
+        figure { margin: 0 0 16px; }
+        figure img { display: block; width: 100%; height: auto; border: 1px solid #8c9da8; border-radius: 5px; }
+        figcaption { margin-top: 6px; color: #abc0d1; font-size: 11px; line-height: 1.45; }
+        .summary { margin: 0; padding: 13px 15px; border-left: 3px solid #d4b074; background: #183751c9; border-radius: 0 7px 7px 0; color: #e8f1f8; font-size: 17px; font-weight: 600; line-height: 1.65; word-break: keep-all; }
+        .article-link { display: flex; flex-shrink: 0; justify-content: space-between; align-items: center; gap: 14px; min-height: 56px; padding: 14px 24px; background: #e9c88c; color: #0a2036; font-size: 19px; font-weight: 900; text-decoration: none; }
+        .article-link:hover { background: #ffdfa4; }
+        footer { display: flex; flex-shrink: 0; background: #07182c; border-top: 1px solid #4a6075; }
+        footer button { flex: 1; min-width: 0; min-height: 46px; padding: 10px 4px; border: 0; background: transparent; color: #edf4fa; font: inherit; font-size: 13px; font-weight: 700; cursor: pointer; }
+        footer button + button { border-left: 1px solid #36516c; }
+        footer button:hover { background: #193d5c; }
+        a:focus-visible, button:focus-visible, .panel:focus-visible { outline: 3px solid #64d9ff; outline-offset: -3px; }
+        html[lang="en"] .brand { font-size: 15px; }
+        html[lang="en"] h1 { font-family: "SUIT", system-ui, sans-serif; font-size: 29px; font-weight: 900; letter-spacing: -.02em; }
+        html[lang="en"] h2 { font-size: 22px; }
+        html[lang="en"] .tabs button { font-size: 14px; }
+        html[lang="en"] .summary { font-size: 16px; }
+        @media (max-width: 420px) {
+            .brand { padding: 13px 45px 13px 18px; font-size: 15px; }
+            .content { padding: 16px 17px 15px; }
+            .kicker { font-size: 11px; }
+            h1 { margin-bottom: 14px; font-size: 25px; }
+            .tabs { gap: 6px; margin-bottom: 16px; }
+            .tabs button { min-height: 50px; padding: 8px 5px; font-size: 14px; }
+            h2 { margin-bottom: 11px; font-size: 21px; }
+            figure { margin-bottom: 13px; }
+            figcaption { font-size: 10px; }
+            .summary { padding: 10px 12px; font-size: 16px; line-height: 1.6; }
+            .article-link { padding: 13px 18px; font-size: 17px; }
+            footer button { font-size: 12px; }
+            html[lang="en"] .brand { font-size: 13px; }
+            html[lang="en"] h1 { font-size: 23px; line-height: 1.3; margin-bottom: 12px; }
+            html[lang="en"] h2 { font-size: 18px; }
+            html[lang="en"] .tabs { margin-bottom: 12px; }
+            html[lang="en"] .tabs button { min-height: 44px; font-size: 12px; }
+            html[lang="en"] .summary { font-size: 15px; }
+        }
+    </style>
+</head>
+<body>
+    <main class="popup" aria-label="국방산업연구소 업무협약 소식">
+        <p class="brand" data-copy="brand">전북대학교 국방산업연구소</p>
+        <article class="content">
+            <div class="content-inner">
+                <p class="kicker" data-copy="kicker">RESEARCH &amp; EDUCATION PARTNERSHIPS</p>
+                <h1 data-copy="headline">연구·교육 협력 확대</h1>
+                <div class="tabs" role="tablist" aria-label="협약 기관 선택">
+                    <button type="button" id="tab-kadis" role="tab" aria-selected="true" aria-controls="panel-kadis" data-copy="tabKadis">한국방위산업학회</button>
+                    <button type="button" id="tab-myongji" role="tab" aria-selected="false" aria-controls="panel-myongji" tabindex="-1" data-copy="tabMyongji">명지대 방산안보연구소</button>
+                </div>
+                <section class="panel" id="panel-kadis" role="tabpanel" aria-labelledby="tab-kadis" tabindex="0" data-post="105">
+                    <p class="date" data-copy="dateKadis">업무협약 체결 · 2026.12.22</p>
+                    <h2><span data-copy="institute">전북대학교 국방산업연구소</span><b data-copy="partnerKadis">× 한국방위산업학회</b></h2>
+                    <figure>
+                        <img src="kadis.jpg" width="700" height="369" alt="전북대학교 국방산업연구소와 한국방위산업학회 업무협약 기념사진" data-alt="photoKadis">
+                        <figcaption data-copy="creditKadis">사진: 전북대학교 / 전자신문</figcaption>
+                    </figure>
+                    <p class="summary" data-copy="summaryKadis">방위산업 공동연구와 전문인력 양성, 학술정보·전문가 교류 및 공동 학술대회·세미나 개최에 협력합니다.</p>
+                </section>
+                <section class="panel" id="panel-myongji" role="tabpanel" aria-labelledby="tab-myongji" tabindex="0" data-post="106" hidden>
+                    <p class="date" data-copy="dateMyongji">업무협약 체결 · 2026.12.23</p>
+                    <h2><span data-copy="institute">전북대학교 국방산업연구소</span><b data-copy="partnerMyongji">× 명지대 방산안보연구소</b></h2>
+                    <figure>
+                        <img src="myongji.png" width="600" height="313" alt="명지대학교 방산안보연구소와 전북대학교 국방산업연구소 업무협약 기념사진" data-alt="photoMyongji">
+                        <figcaption data-copy="creditMyongji">사진: 명지대 방산안보연구소 / 뉴스투데이</figcaption>
+                    </figure>
+                    <p class="summary" data-copy="summaryMyongji">첨단 국방과학기술·방산보안 공동연구, 교육과정 개발과 인력 양성, 국방 AI 데이터센터 기술 협력 등을 추진합니다.</p>
+                </section>
+            </div>
+        </article>
+        <a class="article-link" href="../../pages/community/news-view.html?post=view_105" target="_top"><span data-copy="article">한국방위산업학회 협약 자세히 보기</span><span aria-hidden="true">→</span></a>
+        <footer>
+            <button type="button" data-hide-today data-copy="today">오늘 하루 보지 않기</button>
+            <button type="button" data-hide-forever data-copy="forever">다시 보지 않기</button>
+            <button type="button" data-close data-copy="close">닫기</button>
+        </footer>
+    </main>
+    <script>
+        (function () {
+            const storageKey = 'jbnuCooperation261224HiddenUntil';
+            const english = localStorage.getItem('jbnu-defense-language') === 'en';
+            const articleLabels = english
+                ? ['KADIS Partnership News', 'Myongji Partnership News']
+                : ['한국방위산업학회 협약 자세히 보기', '명지대 협약 자세히 보기'];
+            if (english) {
+                const copy = {
+                    brand: 'K-Defense Industry Research Institute',
+                    kicker: 'RESEARCH & EDUCATION PARTNERSHIPS',
+                    headline: 'Research & Education Partnerships',
+                    tabKadis: 'KADIS',
+                    tabMyongji: 'Myongji University',
+                    dateKadis: 'MOU signed · December 22, 2026', dateMyongji: 'MOU signed · December 23, 2026',
+                    institute: 'JBNU',
+                    partnerKadis: '× Korean Association of Defense Industry Studies',
+                    partnerMyongji: '× Myongji University Defense Security Institute',
+                    creditKadis: 'Photo: JBNU / Electronic Times',
+                    creditMyongji: 'Photo: Myongji University Defense Security Institute / News2day',
+                    summaryKadis: 'Joint research and specialist training, expert exchanges, and co-hosted academic conferences and seminars.',
+                    summaryMyongji: 'Joint research in defense technology and security, specialist education, and defense AI data center cooperation.',
+                    article: articleLabels[0], today: 'Hide for Today', forever: 'Do Not Show Again', close: 'Close',
+                    photoKadis: 'MOU ceremony between the JBNU institute and the Korean Association of Defense Industry Studies',
+                    photoMyongji: 'MOU ceremony between the JBNU institute and Myongji University Defense Security Institute'
+                };
+                document.documentElement.lang = 'en';
+                document.title = 'Research & Education Partnerships | K-Defense Industry Research Institute';
+                document.querySelector('main').setAttribute('aria-label', 'New research and education partnerships');
+                document.querySelector('[role="tablist"]').setAttribute('aria-label', 'Select a partner');
+                document.querySelectorAll('[data-copy]').forEach(element => { element.textContent = copy[element.dataset.copy]; });
+                document.querySelectorAll('[data-alt]').forEach(element => { element.alt = copy[element.dataset.alt]; });
+            }
+            const tabs = Array.from(document.querySelectorAll('[role="tab"]'));
+            const panels = Array.from(document.querySelectorAll('[role="tabpanel"]'));
+            const articleLink = document.querySelector('.article-link');
+            function selectTab(index, focus) {
+                tabs.forEach((tab, i) => {
+                    tab.setAttribute('aria-selected', String(i === index));
+                    tab.tabIndex = i === index ? 0 : -1;
+                    panels[i].hidden = i !== index;
+                });
+                articleLink.href = '../../pages/community/news-view.html?post=view_' + panels[index].dataset.post;
+                articleLink.querySelector('[data-copy]').textContent = articleLabels[index];
+                if (focus) tabs[index].focus();
+                fitPopupToContent();
+            }
+            tabs.forEach((tab, index) => {
+                tab.addEventListener('click', () => selectTab(index, false));
+                tab.addEventListener('keydown', event => {
+                    const next = { ArrowRight: (index + 1) % tabs.length, ArrowLeft: (index + tabs.length - 1) % tabs.length, Home: 0, End: tabs.length - 1 }[event.key];
+                    if (next !== undefined) { event.preventDefault(); selectTab(next, true); }
+                });
+            });
+            function closePopup() {
+                if (window.opener) { window.close(); return; }
+                window.parent.postMessage({ type: 'jbnu-main-popup-close' }, location.origin === 'null' ? '*' : location.origin);
+            }
+            articleLink.addEventListener('click', event => {
+                if (window.opener && !window.opener.closed) {
+                    event.preventDefault();
+                    window.opener.location.href = event.currentTarget.href;
+                    window.opener.focus();
+                    window.close();
+                }
+            });
+            document.querySelector('[data-hide-today]').addEventListener('click', () => {
+                const offset = 9 * 60 * 60 * 1000;
+                const day = 24 * 60 * 60 * 1000;
+                localStorage.setItem(storageKey, String((Math.floor((Date.now() + offset) / day) + 1) * day - offset));
+                closePopup();
+            });
+            document.querySelector('[data-hide-forever]').addEventListener('click', () => { localStorage.setItem(storageKey, 'forever'); closePopup(); });
+            document.querySelector('[data-close]').addEventListener('click', closePopup);
+            let lastHeight = 0;
+            function fitPopupToContent() {
+                const content = document.querySelector('.content');
+                const inner = document.querySelector('.content-inner');
+                const contentStyle = getComputedStyle(content);
+                const mainStyle = getComputedStyle(document.querySelector('.popup'));
+                const height = Math.ceil(
+                    document.querySelector('.brand').getBoundingClientRect().height
+                    + inner.getBoundingClientRect().height
+                    + parseFloat(contentStyle.paddingTop) + parseFloat(contentStyle.paddingBottom)
+                    + articleLink.getBoundingClientRect().height
+                    + document.querySelector('footer').getBoundingClientRect().height
+                    + parseFloat(mainStyle.borderTopWidth) + parseFloat(mainStyle.borderBottomWidth)
+                );
+                if (!Number.isFinite(height) || height === lastHeight) return;
+                lastHeight = height;
+                if (window.opener) {
+                    const outerHeight = Math.min(height + Math.max(0, window.outerHeight - window.innerHeight), screen.availHeight);
+                    if (Math.abs(window.outerHeight - outerHeight) > 1) window.resizeTo(window.outerWidth, outerHeight);
+                } else if (window.parent !== window) {
+                    window.parent.postMessage({ type: 'jbnu-main-popup-size', height }, location.origin === 'null' ? '*' : location.origin);
+                }
+            }
+            fitPopupToContent();
+            window.addEventListener('resize', fitPopupToContent);
+            if (document.fonts) document.fonts.ready.then(fitPopupToContent);
+            if (typeof ResizeObserver !== 'undefined') new ResizeObserver(fitPopupToContent).observe(document.querySelector('.content-inner'));
+        })();
+    </script>
+</body>
+</html>

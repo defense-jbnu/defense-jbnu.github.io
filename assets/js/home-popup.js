@@ -1,6 +1,20 @@
 (function () {
     const popupConfigs = [
         {
+            id: 'cooperation',
+            url: 'popup/cooperation_261224/index.html',
+            name: 'jbnuCooperationPopup',
+            storageKey: 'jbnuCooperation261224HiddenUntil',
+            startAt: '2026-12-24T00:00:00+09:00',
+            endAt: '2026-12-30T23:59:59.999+09:00',
+            title: '국방산업연구소 업무협약 소식',
+            titleEn: 'New Research and Education Partnerships',
+            mobilePriority: 4,
+            width: 560,
+            height: 900,
+            autoHeight: true
+        },
+        {
             id: 'hunter-appointment',
             url: 'popup/hunter-appointment_261218/index.html',
             name: 'jbnuHunterAppointmentPopup',
